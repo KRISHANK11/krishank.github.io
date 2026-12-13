@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Krishank — An Unfinished Mind. An Endless Vision.</title>
+<meta name="description" content="Krishank’s personal site: technology, creativity, music, cinema, gaming and learning.">
+<meta property="og:title" content="Krishank"><meta property="og:description" content="An Unfinished Mind. An Endless Vision.">
+<link rel="icon" href="assets/icons/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;1,9..144,300&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/animations.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+<div id="progress"></div><div id="cursor" aria-hidden="true"></div><div class="grain" aria-hidden="true"></div>
+<header>
+<a href="#home" class="logo">Krishank</a>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav"><a href="#home">Home</a><a href="#about">About</a><a href="#interests">Interests</a><a href="#sports">Sports</a><a href="#education">Education</a><a href="#mindset">Mindset</a><a href="#contact">Contact</a></nav>
+</header>
+<audio id="song" src="assets/audio/song.mp3" loop preload="auto"></audio>
+<button id="sound" type="button" aria-pressed="false">Music: off</button>
+<main>
+<section id="home" class="hero">
+<div class="orb" data-parallax=".25" aria-hidden="true"></div><canvas id="stars" aria-hidden="true"></canvas>
+<h1>Krishank</h1>
+<p class="lead">An Unfinished Mind.<br>An Endless Vision.</p>
+<p>Curiosity drives me. Creativity defines me. Possibilities keep me moving.</p>
+<a class="scroll magnetic" href="#about">Scroll to explore</a>
+</section>
+
+<section id="about" class="about">
+<figure class="photo reveal"><img src="assets/images/photo.png" alt="Photograph of Krishank"></figure>
+<div class="reveal">
+<h2>There’s More Than Meets the Eye.</h2>
+<p>I’m a student interested in technology, creativity, music, cinema and gaming, and in getting a little better all the time.</p>
+<p>I like knowing how things work. A website, a game, a film or a song can all send me looking for what is underneath. Some days that means writing code, other days it means a new album, one more episode or an edit I want to try.</p>
+<p class="words">Curiosity. Independent thinking. Creativity. Ambition. Intellectual exploration.</p>
+</div>
+</section>
+
+<section id="interests">
+<div class="ihead"><div class="reveal"><h2>Different Interests. One Curious Mind.</h2><p>Some of these I build with, some I play, and some I simply enjoy. Together they are a good picture of what holds my attention.</p></div><img class="shot reveal" src="https://images.pexels.com/photos/574077/pexels-photo-574077.jpeg?auto=compress&w=1600" alt="Code on a laptop screen" loading="lazy" onerror="this.remove()"></div>
+<article class="world tech"><pre aria-hidden="true">const mind = {
+  curious: true,
+  finished: false
+};
+while (!mind.finished) learn();</pre>
+<div class="reveal"><h3>Technology</h3><p>This is where I get to make things. I write a bit, break it, work out why, and try again. Web pages are a favourite because the result shows up right away.</p><ul><li>Web development</li><li>JavaScript</li><li>HTML and CSS</li><li>Python</li><li>Software development</li><li>UI/UX design</li><li>Cybersecurity</li></ul></div></article>
+<article class="world game"><div class="floor" aria-hidden="true"></div><img class="shot  reveal" src="assets/images/gaming.png" alt="Game art of two characters on a motorbike" style="aspect-ratio:3/2" loading="lazy" onerror="this.remove()"><div class="reveal"><h3>Gaming</h3><p>I enjoy big, immersive games, and I’m curious about what goes into them: how a world is designed and how a game is built.</p><ul><li>AAA gaming</li><li>Game development</li><li>Game design</li><li>Immersive experiences</li></ul></div></article>
+<article class="world music"><div class="eq" aria-hidden="true"></div><img class="shot last reveal" src="assets/images/music.png" alt="Headphones beside a tablet playing music" style="aspect-ratio:3/4;width:min(100%,24rem)" loading="lazy" onerror="this.remove()"><div class="reveal"><h3>Music</h3><p class="big">Eminem, Kanye West, Kendrick Lamar, Snoop Dogg, Tame Impala, Steve Lacy</p><p>I listen to a lot of hip-hop and rap, with Tame Impala and Steve Lacy in the mix. A good track can set the mood for a whole day or for an edit.</p></div></article>
+<article class="world cinema"><img class="shot wide reveal" src="https://commons.wikimedia.org/wiki/Special:FilePath/Chicago_Auditorium_Building,_interior_from_balcony.jpg?width=1200" alt="Rows of seats in an auditorium" loading="lazy" onerror="this.remove()"><div class="duo reveal"><div><h3>Cinema</h3><p class="big">Breaking Bad<br>Fight Club<br>Mr. Robot<br>Dark<br>The Dark Knight</p><p>These are things I love to watch. I’m drawn to psychological thrillers and complicated characters, the kind you keep thinking about after the screen goes dark.</p></div><div><h3>Anime</h3><p class="big">Naruto<br>Blue Lock<br>Demon Slayer</p><p>I watch anime for the rivalries, the fights and characters who refuse to stay where they started.</p></div></div></article>
+
+</section>
+
+<section id="sports" class="pad">
+<h2 class="reveal">Sports I Follow.</h2>
+<div class="athletes">
+<figure class="reveal"><img src="assets/images/virat.png" alt="Virat Kohli" style="object-position:center" loading="lazy"><figcaption><h3>Virat Kohli</h3><p>Cricket. I’m a big fan.</p></figcaption></figure>
+<figure class="reveal"><img src="assets/images/ronaldo.png" alt="Cristiano Ronaldo" style="object-position:bottom" loading="lazy"><figcaption><h3>Cristiano Ronaldo</h3><p>Football. Number 7 has my support.</p></figcaption></figure>
+<figure class="reveal"><img src="assets/images/max.png" alt="Max Verstappen" style="object-position:center" loading="lazy"><figcaption><h3>Max Verstappen</h3><p>Formula 1. He’s my driver.</p></figcaption></figure>
+<figure class="reveal"><img src="assets/images/goggins.png" alt="David Goggins" style="object-position:center" loading="lazy"><figcaption><h3>David Goggins</h3><p>I admire him for his discipline and mental toughness.</p></figcaption></figure>
+</div>
+</section>
+
+<section id="education" class="pad">
+<h2 class="reveal">Learning Today. Building Tomorrow.</h2>
+<p class="intro reveal">School gives me the foundations. My own projects are where I try things out.</p>
+<ol class="path">
+<li class="reveal"><h3>Where I am</h3><p>Class 10 at Narayana. Telangana SSC, English medium. First language Telugu, second language Hindi.</p></li>
+<li class="reveal"><h3>What pulls me in</h3><p>Mathematics, Physics, Chemistry, Computer Science and logical problem-solving.</p></li>
+<li class="reveal"><h3>What I’m building</h3><p>HTML, CSS and JavaScript, frontend development, Python exploration, software development and practical coding projects.</p></li>
+</ol>
+</section>
+
+<section id="mindset" class="pad">
+<h2 class="reveal">Always Learning. Never Settling.</h2>
+<p class="intro reveal">Outside class I like to build, edit and experiment. Not everything works the first time, and that is part of the fun.</p>
+<div class="dev reveal"><h3>Development</h3><p>Exploring web development, learning HTML, CSS and JavaScript, experimenting with Python, building websites and exploring software.</p></div>
+<div class="studio reveal"><div class="frames" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="timeline" aria-hidden="true"><b></b><b></b><b></b><b></b><span></span></div>
+<h3>Video editing and visual creativity</h3><p>Cinematic and music-synced edits, transitions, visual effects, colour grading, composition, new styles and telling stories through the cut.</p></div>
+<div class="lab reveal"><h3>Experimentation</h3><img class="shot wide reveal" src="https://commons.wikimedia.org/wiki/Special:FilePath/Arduino_con_breadboard.jpg?width=1200" alt="Arduino board wired to a breadboard" loading="lazy" onerror="this.remove()"><p>Trying new technologies.</p><p>Exploring creative tools.</p><p>Developing new skills.</p><p>Turning ideas into experiments.</p></div>
+</section>
+
+<section id="contact" class="pad contact">
+<h2 class="reveal">Every Conversation Starts Somewhere.</h2>
+<div class="links">
+  <a class="magnetic" href="mailto:krishankratna@gmail.com" data-todo>Email</a>
+  <a class="magnetic" href="https://github.com/KRISHANK11" data-todo>GitHub</a>
+  <a class="magnetic" href="https://www.instagram.com/ale_krishankratna/" data-todo>Instagram</a>
+</div>
+</section>
+</main>
+<footer class="pad"><p>Designed with curiosity. Built with intention.</p><p>© 2026 KRISHANK.</p><p class="credits">Photos from Pexels and Wikimedia Commons: <a href="https://www.pexels.com/photo/code-coding-computer-data-574077/">code</a>, <a href="https://commons.wikimedia.org/wiki/File:Chicago_Auditorium_Building,_interior_from_balcony.jpg">auditorium</a>, <a href="https://commons.wikimedia.org/wiki/File:Arduino_con_breadboard.jpg">Arduino</a>.</p></footer>
+<script src="js/main.js"></script><script src="js/interactions.js"></script>
+</body></html>
